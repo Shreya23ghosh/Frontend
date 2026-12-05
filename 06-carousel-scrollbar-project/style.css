@@ -1,0 +1,54 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,body{
+    height: 100%;
+    width: 100%;
+}
+
+h1{
+  font-size: 200px;
+  -webkit-text-stroke: 2px greenyellow;
+ 
+}
+
+#parent{
+    height: 300px;
+    width: 100%;
+    background-color: #888;
+    display: flex;
+    gap: 20px;
+    padding:10px;
+    flex-wrap: nowrap;
+     overflow: auto
+}
+
+.child{
+    height: 100%;
+    width:200px;
+    background-color: blanchedalmond;
+    border-radius: 20px;
+    flex-shrink:0;
+}
+
+#parent::-webkit-scrollbar{
+    /* scrollbar disappear */
+    /* display: none;    */
+     background-color: rgb(179, 127, 227);
+     height: 2px;
+
+}
+
+#parent::-webkit-scrollbar-thumb{
+     background-color: blueviolet; 
+     /* custom scrollbar */
+}
+.child img{
+    height:100%;
+    width:100%;
+    object-fit: cover;
+    border-radius: 20px;
+}
