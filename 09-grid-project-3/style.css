@@ -1,0 +1,60 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,body{
+    height: 100%;
+    width: 100%;
+}
+
+main{
+    height: 100%;
+    width: 100%;
+    background-color: black;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 60px  1fr 175px 175px;
+    /* grid-template-rows: 60px  1fr 0.5fr 0.5fr; */
+
+    grid-gap: 10px;
+    padding: 4px;
+
+    grid-template-areas: "header header header"
+                          "section section section"
+                          "div1 div2 div3"
+                          "div1 div4 div3";
+}
+
+header{
+    background-color: olive;
+    grid-area: header;
+}
+
+section{
+    background-color: olivedrab;
+     grid-area: section;
+}
+
+#div1{
+    background-color: orange;
+     grid-area: div1;
+}
+
+#div2{
+    background-color: orangered;
+     grid-area: div2;
+}
+
+#div3{
+    background-color: rgba(227, 96, 48, 0.954);
+     grid-area: div3;
+}
+
+#div4{
+    background-color: rgb(191, 115, 1);
+    grid-area: div4;
+
+}
