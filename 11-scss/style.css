@@ -1,0 +1,43 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  width: 100%;
+}
+
+main {
+  height: 100%;
+  width: 100%;
+  display: flex;
+}
+main section {
+  height: 100%;
+  flex-grow: 1;
+  border: 2px solid black;
+  background-size: cover;
+  background-position: center;
+}
+main section:hover {
+  flex-grow: 2;
+  transition: all 0.7s cubic-bezier(0.19, 1, 0.22, 1);
+  cursor: pointer;
+}
+main section:nth-child(1) {
+  background-image: url(https://i.pinimg.com/736x/e1/85/01/e185014684a2d66a31de2879c5d4e47f.jpg);
+}
+main section:nth-child(2) {
+  background-image: url(./loki.png);
+}
+main section:nth-child(3) {
+  background-image: url(https://i.pinimg.com/736x/37/b8/9b/37b89be954525ff47ddafe26611882a2.jpg);
+}
+main section:nth-child(4) {
+  background-image: url(https://i.pinimg.com/1200x/b1/62/26/b16226b16c164ff09d60c685054e436d.jpg);
+}
+main section:nth-child(5) {
+  background-image: url(https://i.pinimg.com/736x/c7/09/e1/c709e1ab1ba99675d8e15cb0e34ed320.jpg);
+}/*# sourceMappingURL=style.css.map */
