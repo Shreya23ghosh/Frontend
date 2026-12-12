@@ -1,0 +1,120 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+@font-face {
+  font-family: h1;
+  src: url(./h1_Chillax-Regular.woff);
+}
+@font-face {
+  font-family: h6;
+  src: url(./h6.woff2);
+}
+@font-face {
+  font-family: para;
+  src: url(./peragraph_Satoshi-Light.woff);
+}
+
+html, body {
+  height: 100%;
+  width: 100%;
+}
+
+html {
+  color: rgb(255, 250, 250);
+}
+
+body {
+  background-color: #1b1a1a;
+}
+
+main {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 0 rem;
+  align-items: center;
+}
+main section {
+  max-width: 2000px;
+}
+main section {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding: 9px;
+}
+main section .top {
+  width: 100%;
+}
+main section .top img {
+  width: 100%;
+  border-radius: 0.7rem;
+}
+main section .bottom {
+  display: flex;
+  flex-direction: column;
+  gap: 2.5rem;
+  padding: 1.3rem;
+  background-color: #242424;
+  border-radius: 0.7rem;
+}
+main section .bottom h5 {
+  font-size: 0.9rem;
+  font-weight: 400;
+  font-family: h6;
+  text-transform: uppercase;
+}
+main section .bottom .text {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+main section .bottom .text h1 {
+  font-family: h1;
+  font-size: 2rem;
+  font-weight: 200;
+  text-transform: uppercase;
+}
+main section .bottom .text p {
+  font-family: para;
+  font-size: 1.3rem;
+  font-weight: 100;
+  line-height: 1.5;
+  opacity: 0.6;
+}
+main section .bottom .text h6 {
+  font-family: h6;
+  width: -moz-fit-content;
+  width: fit-content;
+  font-size: 1rem;
+}
+
+@media (min-width: 990px) {
+  main {
+    overflow: hidden;
+  }
+  main section {
+    flex-direction: row;
+    padding: 1rem 3rem;
+  }
+  main section .top, main section .bottom {
+    width: 50%;
+  }
+  main section .bottom {
+    justify-content: space-between;
+    padding: 3rem 4rem;
+  }
+  main section .bottom .text {
+    gap: 1.5rem;
+  }
+  main section .bottom .text h1 {
+    font-size: 3.5rem;
+    font-weight: 400;
+  }
+  main section .bottom .text p {
+    width: 85%;
+  }
+}/*# sourceMappingURL=style.css.map */
