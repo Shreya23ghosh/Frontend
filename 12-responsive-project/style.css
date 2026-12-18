@@ -264,5 +264,6 @@ main section.view4 .card .bottom {
   }
   main section.view4 {
     flex-direction: row;
+    padding: 1rem 3rem;
   }
 }/*# sourceMappingURL=style.css.map */
