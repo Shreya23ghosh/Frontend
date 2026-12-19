@@ -19,13 +19,13 @@ nav {
 nav .nav1 {
   display: flex;
   align-items: center;
-  gap: 20px;
+  gap: 17px;
   width: 300px;
 }
 nav .nav1 img {
   height: 50px;
 }
-nav .nav1 h6 {
+nav .nav1 h4 {
   font-size: 20px;
   font-weight: 100;
 }
@@ -36,9 +36,8 @@ nav .nav2 {
   gap: 20px;
 }
 nav .nav2 h4 {
-  font-size: 17px;
-  font-weight: 300;
-  opacity: 0.8;
+  font-size: 20px;
+  font-weight: 100;
 }
 nav .nav2 img {
   height: 30px;
