@@ -168,6 +168,55 @@ main section.view3 .bottom .paragraphs p {
 main section.view3 .bottom > p {
   text-transform: uppercase;
 }
+main section.view5 {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  width: 100%;
+  padding: 1rem;
+}
+main section.view5 .top {
+  width: 100%;
+}
+main section.view5 .top img {
+  width: 100%;
+  border-radius: 0.7rem;
+}
+main section.view5 .bottom {
+  display: flex;
+  flex-direction: column;
+  gap: 2.5rem;
+  padding: 1.9rem;
+  background-color: #242424;
+  border-radius: 0.7rem;
+}
+main section.view5 .bottom p {
+  font-size: 0.9rem;
+  letter-spacing: 1px;
+  font-weight: 500;
+  font-family: h6;
+}
+main section.view5 .bottom .paragraphs {
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+}
+main section.view5 .bottom .paragraphs h2 {
+  font-family: h1;
+  font-size: 2rem;
+  font-weight: 200;
+  text-transform: uppercase;
+}
+main section.view5 .bottom .paragraphs p {
+  font-family: para;
+  font-size: 1.1rem;
+  font-weight: 200;
+  line-height: 1.5;
+  opacity: 0.6;
+}
+main section.view5 .bottom > p {
+  text-transform: uppercase;
+}
 main section.view4 {
   display: flex;
   flex-direction: column;
@@ -274,5 +323,28 @@ main section.view4 #card3 {
   main section.view4 {
     flex-direction: row;
     padding: 1rem 3rem;
+  }
+  main section.view5 {
+    flex-direction: row-reverse;
+    padding: 1rem 3rem;
+  }
+  main section.view5 .top, main section.view5 .bottom {
+    width: 50%;
+  }
+  main section.view5 .bottom {
+    justify-content: space-between;
+    padding: 3rem 4rem;
+    gap: 3rem;
+  }
+  main section.view5 .bottom .paragraphs {
+    display: flex;
+    gap: 1rem;
+  }
+  main section.view5 .bottom .paragraphs h2 {
+    font-size: 3rem;
+    font-weight: 400;
+  }
+  main section.view5 .bottom .paragraphs p {
+    width: 85%;
   }
 }/*# sourceMappingURL=style.css.map */
