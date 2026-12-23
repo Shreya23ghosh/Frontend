@@ -267,6 +267,55 @@ main section.view4 #card2 {
 main section.view4 #card3 {
   background-image: url("https://assets-global.website-files.com/63cffb7c16ab3347fc9734c8/63d2ccbdc1f945f817bf4fd7_team-03-p-800.webp");
 }
+main section.view6 {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  width: 100%;
+  padding: 1rem;
+}
+main section.view6 .top {
+  width: 100%;
+}
+main section.view6 .top img {
+  width: 100%;
+  border-radius: 0.7rem;
+}
+main section.view6 .bottom {
+  display: flex;
+  flex-direction: column;
+  gap: 2.5rem;
+  padding: 1.9rem;
+  background-color: #242424;
+  border-radius: 0.7rem;
+}
+main section.view6 .bottom p {
+  font-size: 0.9rem;
+  letter-spacing: 1px;
+  font-weight: 500;
+  font-family: h6;
+}
+main section.view6 .bottom .paragraphs {
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+}
+main section.view6 .bottom .paragraphs h2 {
+  font-family: h1;
+  font-size: 2rem;
+  font-weight: 200;
+  text-transform: uppercase;
+}
+main section.view6 .bottom .paragraphs h6 {
+  font-family: h6;
+  width: -moz-fit-content;
+  width: fit-content;
+  font-size: 1rem;
+  justify-content: space-between;
+}
+main section.view6 .bottom > p {
+  text-transform: uppercase;
+}
 
 @media (min-width: 990px) {
   main {
@@ -346,5 +395,24 @@ main section.view4 #card3 {
   }
   main section.view5 .bottom .paragraphs p {
     width: 85%;
+  }
+  main section.view6 {
+    flex-direction: row;
+    padding: 1rem 3rem;
+  }
+  main section.view6 .top, main section.view6 .bottom {
+    width: 50%;
+  }
+  main section.view6 .bottom {
+    padding: 3rem 4rem;
+    gap: 3rem;
+  }
+  main section.view6 .bottom .paragraphs {
+    display: flex;
+    gap: 1rem;
+  }
+  main section.view6 .bottom .paragraphs h2 {
+    font-size: 3rem;
+    font-weight: 400;
   }
 }/*# sourceMappingURL=style.css.map */
