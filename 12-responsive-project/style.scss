@@ -303,7 +303,7 @@ main{
    section.view6{
     @include flex-column(0.5rem);
     width: 100%;
-    padding: 1rem;
+    // padding: 5rem;
 
     .top{
         width: 100%;
@@ -349,6 +349,50 @@ main{
         }
     .bottom>p{
         text-transform: uppercase;
+    }
+   }
+
+   section.view7{
+    @include flex-column(0.5rem);
+    width: 100%;
+    padding: 4rem;
+    background-color: #CEBD63;
+    border-radius: 0.7rem;
+    color: #242424;
+    text-transform: uppercase;
+  
+
+    .top{
+        h6{
+            font-size: 1rem;
+            font-family: h6;
+            font-weight: 400;
+            gap: 1rem;
+        }
+    }
+    .bottom{
+        display: flex;
+        align-items: center;
+        gap: 6rem;
+        
+
+        h2{
+            font-family: h1;
+            font-size: 5.5rem;
+            font-weight: 200;
+            line-height: 5rem;
+        }
+
+        button{
+            border-radius: 0.7rem;
+            padding: 1.2rem 1.5rem;
+            font-size: 1rem;
+            background-color: #1c1b1b;
+            color: #F4F2ED;
+            border-style: none;
+            text-transform: uppercase;
+            
+        }
     }
    }
 }
