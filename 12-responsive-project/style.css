@@ -326,6 +326,11 @@ main section.view7 {
   color: #242424;
   text-transform: uppercase;
 }
+main section.view7 .top {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
 main section.view7 .top h6 {
   font-size: 1rem;
   font-family: h6;
